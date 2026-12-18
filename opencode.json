@@ -4,8 +4,15 @@
     "AGENTS.md",
     ".opencode/context/coding-standards.md",
     ".opencode/context/project-overview.md",
-    ".opencode/context/current-feature.md"
+    ".opencode/context/current-feature.md",
+    ".opencode/**/*.md"
   ],
+  "references": {
+    "context": {
+      "path": ".opencode/context",
+      "description": "Project context documents"
+    }
+  },
   "permission": {
     "edit": "ask",
     "bash": {

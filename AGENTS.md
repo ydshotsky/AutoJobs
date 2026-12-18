@@ -5,10 +5,14 @@ AN AI-assisted platform for jobseekers and employers, providing a platform to co
 
 Read these for full project context:
 
-- @context/project-overview.md: Features, data models, tech stack, UI/UX
-- @context/coding-standards.md: Code conventions and patterns
-- @context/ai-interaction.md : Workflow and communication guidelines
-- @context/current-feature.md: What we are currently working on
+- `.opencode/context/project-overview.md`: Features, data models, tech stack, UI/UX
+- `.opencode/context/coding-standards.md`: Code conventions and patterns
+- `.opencode/context/ai-interaction.md`: Workflow and communication guidelines
+- `.opencode/context/current-feature.md`: What we are currently working on
+
+These files are loaded automatically as OpenCode instructions via `opencode.json`.
+Use literal paths like `.opencode/context/project-overview.md` when asking for them;
+`@` file search does not include hidden directories such as `.opencode`.
 
 ## Project
 - Spring Boot 4.2.0 single-module app (Gradle Kotlin DSL, Java 21), group `com`, root package `com.autojobs`.
